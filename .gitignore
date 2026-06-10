@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Build
+build/
+dist/
+*.whl
+
+# Environment
+.env
+.env.local
+*.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Media outputs (user-generated)
+*.mp4
+*.mov
+*.avi
+output/
+output_*/
+edit/
+renders/
+samples/*.mp4
+samples/**/*.mp4
+samples/*.jpg
+samples/**/*.jpg
+
+# Logs
+*.log
+logs/
+
+# Generated
+graphify-out/
+node_modules/
