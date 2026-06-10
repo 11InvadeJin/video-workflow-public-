@@ -44,9 +44,13 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-# === 常量 ===
-MINIMAX_BASE = "https://api.minimaxi.com"
-MINIMAX_IMG_MODEL = "image-01"
+# === 常量(通过 env var 配置,避免硬编码第三方服务) ===
+# 设置以下环境变量后再运行:
+#   MiniMax_BASE_URL    - API 端点(任何兼容 OpenAI Images API 的服务)
+#   MiniMax_IMG_MODEL   - 模型名
+#   MiniMax_API_KEY     - API key
+MINIMAX_BASE = os.environ.get("MiniMax_BASE_URL", "")
+MINIMAX_IMG_MODEL = os.environ.get("MiniMax_IMG_MODEL", "")
 DEFAULT_REFERENCE = os.environ.get(
     "V6_REFERENCE_IMAGE",
     str(Path(__file__).parent / "samples" / "reference.jpg"),
@@ -172,7 +176,7 @@ PALETTES = {
 # === i2i 调用 (带 retry) ===
 def call_i2i(prompt: str, reference_b64: str, aspect_ratio: str = "16:9",
              max_retries: int = 3) -> str:
-    """调 MiniMax image-01 image-to-image, 返回本地保存路径。"""
+    """调 i2i image-to-image (兼容 OpenAI Images API 的服务),返回本地保存路径。"""
     token = os.environ.get("ANTHROPIC_AUTH_TOKEN", "").strip()
     if not token:
         raise RuntimeError("ANTHROPIC_AUTH_TOKEN not set")

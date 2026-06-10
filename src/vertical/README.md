@@ -45,11 +45,12 @@ python v6_layered_i2i.py --template sphere_formula --ref-image "$V6_REFERENCE_IM
 python v6_layered_video.py --compose
 ```
 
-需要 MiniMax `image-01` API key(或其他兼容 OpenAI Images API 的服务):
+需要兼容 OpenAI Images API 的服务(任何 `image-to-image` 端点):
 
 ```bash
 export MiniMax_API_KEY="your-api-key"
-export MiniMax_BASE_URL="https://api.minimaxi.com"  # 默认,可改
+export MiniMax_BASE_URL="https://your-api-endpoint.com"  # 替换为你的服务地址
+export MiniMax_IMG_MODEL="your-model-name"              # 替换为你的模型名
 ```
 
 ## 关键设计原则
