@@ -10,6 +10,14 @@
 | **横版 (Horizontal)** | 长视频,5–11 min | ~25 min / 单版本 | B 站 / 百家号 / 视频号长片 |
 | **竖版 (Vertical)** | 短视频,30–60 s | ~5–10 min | 抖音 / 小红书 / 视频号 |
 
+## 📦 姊妹 Repo(只关心一种的可以直接看)
+
+如果你只关心**横版长视频**,看: [video-workflow-horizontal](https://github.com/11InvadeJin/video-workflow-horizontal)
+
+如果你只关心**竖版短视频**,看: [video-workflow-vertical](https://github.com/11InvadeJin/video-workflow-vertical)
+
+本 repo 是**总览 + 选型决策树**,包含横/竖双主线索引 + 通用方法论。
+
 ## ✨ 核心能力
 
 - 🎬 **真源驱动**:`shots.json` / 文案文件 → 一键出片,无需手动剪辑
